@@ -1,10 +1,18 @@
-FrameData:spreadsheet
+# backend:
+## DataBase in GoogleDrive
+FrameData:google spreadsheet
 
-(convert)
+I/F:gspread on python
 
-SheildLag Aerial,Ground:dictionary(pickle)
-StartUp:dictionary(pickle)
+## DataBase in github created by python
+acsending order 
+* SheildLag Aerial,Ground:dictionary(pickle)
+* StartUp:dictionary(pickle)
 
-(convert)
+I/F:
+# frontend:
+## UI by javascript
+PunishmentList:github html
 
-PunishmentList:github wiki or html
+* react.js
+* vue.js
