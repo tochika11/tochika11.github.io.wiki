@@ -14,5 +14,5 @@ I/F:
 ## UI by javascript
 PunishmentList:github html
 
-* react.js
-* vue.js
+* react.js:in the future
+* vue.js:in the future
