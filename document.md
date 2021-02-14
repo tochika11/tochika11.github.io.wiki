@@ -16,7 +16,7 @@ PunishmentList:github html
 
 
 ***
-todo
+todo# 
 
 * ガード硬直
 * 必殺技　情報源なし
