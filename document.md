@@ -17,6 +17,7 @@ PunishmentList:github html
 
 ***
 todo
+
 * ガード硬直
 * 必殺技　情報源なし
 * ベヨネッタ　空中攻撃　長押し最速
