@@ -11,8 +11,11 @@ acsending order
 
 I/F:
 # frontend:
-## UI by javascript
+## UI by react.js,material-ui
 PunishmentList:github html
 
-* react.js:in the future
-* vue.js:in the future
+
+***
+todo
+* ガード硬直追加：ベヨネッタ　空中攻撃　長押し最速
+* キャラクタ情報統合　統合対象は不明確
