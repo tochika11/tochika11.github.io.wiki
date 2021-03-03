@@ -1,6 +1,6 @@
-Welcome to the friendly-computing-machine wiki!
+Welcome to tochika11.github.io wiki!
 
-SSBU panishmentList
+SSBU panishmentList TochikaSmashTool
 
-* [tool](https://tochika11.github.io/smash-tool/)
+* [tool](https://tochika11.github.io/)
 * [document](document)
